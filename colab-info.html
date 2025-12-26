@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="/css/style-colab-info.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <aside>
+        <h2>VAR</h2>
+        <ul>
+            <li><a href="home-test.html"><i class="bi bi-house"></i> Início</a></li>
+            <li><a href="/team.html" class=""><i class="bi bi-people"></i> Equipes</a></li>
+            <li><a href="/business.html"><i class="bi bi-building"></i> Meu Negócio</a></li>
+            <li><a href="/manage-colab.html"><i class="bi bi-person-circle"></i> Gerenciar Colaboradores</a></li>
+            <li><a href="/conversationAI.html"><i class="bi bi-robot"></i> AIV </a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <header>
+            <div class="itm-1">
+                <form action="my-form">
+                    <input type="text" id="search" placeholder="Sobre o negocio...">
+                    <input type="submit" id="button" value="Perguntar">
+                </form>
+            </div>
+            <div class="itm-2">
+                <i class="bi bi-sun"></i>
+                <i class="bi bi-person-fill"></i>
+                <i class="bi bi-floppy2"></i>
+            </div>
+        </header>
+        <div class="cont-1">
+            <div class="itm-box1">
+                <div class="chart-container">
+                    <canvas id="graficoProdutividade"></canvas>
+                </div>
+            <div class="chart-container">
+            <canvas id="graficoPontualidade"></canvas>
+            </div>
+            </div>
+            <div class="itm-box2">
+                 <div class="button-fun">
+                    <button onclick="">Iniciar Avaliaçao</button>
+                </div>
+                <div class="button-fun">
+                    <button id="gerenciarMetricas">Gerenciar Indicadores</button>
+                </div>
+                <div class="button-fun">
+                    <button id="dadosFuncionario">Dados do Integrante</button>
+                </div>
+                 <div class="button-fun">
+                    <button onclick="">Enviar Relatorio</button>
+                </div>
+                <div class="button-fun">
+                    <button id="deletarFun">Deletar Integrante</button>
+                </div>
+                
+                
+            </div>
+            </div>
+        </div>
+        <div class="cont-2">
+            <div class="itm-box3">
+                <div class="area-desc1">
+                    <canvas id="radarFuncionario"></canvas>
+                </div>
+                <div class="area-desc2">
+                    <h5><strong>historico de relatorios</strong></h5>
+                    <div class="area-table">
+                        <table>
+                            <thead> <!-- Cabeçalho -->
+                                <tr class="titulo-table">
+                                <th>Nome</th>
+                                <th>Titulo relatorio</th>
+                                <th>Data avaliaçao</th>
+                                <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="corpo-relatorio"> <!-- Corpo -->
+                                <tr class="dado-table">
+                                
+                                </tr>
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                </div>
+
+            </div>
+            <div class="itm-box4">
+                <div class="button-center">
+                    <button id="gerarRelatorio">Gerar Relatorio</button>
+                </div>
+            </div>
+
+        </div>
+
+        
+
+        
+    </main>
+    <script src="/javascript/colab-info-page-logic.js"></script>
+    <script src="/javascript/relatorio-logic.js"></script>
+    <script src="/javascript/colab-grafic.js"></script>
+    <script src="/javascript/robot-AI.js"></script>
+
+
+
+        
+</body>
+</html>

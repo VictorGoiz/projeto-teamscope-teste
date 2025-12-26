@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Equipes</title>
+    <link rel="stylesheet" href="/css/style-team.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <aside>
+        <h2>VAR</h2>
+        <ul>
+            <li><a href="home-test.html"><i class="bi bi-house"></i> Início</a></li>
+            <li><a href="/team.html" class=""><i class="bi bi-people"></i> Equipes</a></li>
+            <li><a href="/business.html"><i class="bi bi-building"></i> Meu Negócio</a></li>
+            <li><a href="/manage-colab.html"><i class="bi bi-person-circle"></i> Gerenciar Colaboradores</a></li>
+            <li><a href="/conversationAI.html"><i class="bi bi-robot"></i> AIV </a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <header>
+            <div class="itm-1">
+                <form action="my-form">
+                    <input type="text" id="search" placeholder="Sobre o negocio...">
+                    <input type="submit" id="button" value="Perguntar">
+                </form>
+            </div>
+            <div class="itm-2">
+                <i class="bi bi-sun"></i>
+                <i class="bi bi-person-fill"></i>
+                <i class="bi bi-floppy2"></i>
+            </div>
+        </header>
+
+        <section>
+            <div class="btns">
+                <button type="button" id="CriarEquipe">Criar Equipe</button>
+                
+            
+            </div>
+
+            <div id="criacaoForm"></div>
+            <div id="criacaoForm-adcFun"></div>
+        </section>
+        <div id="c-eq"></div>
+    </main>
+
+    <script src="/javascript/team-page-logic.js"></script>
+    <script src="/javascript/robot-AI.js"></script>
+</body>
+</html>

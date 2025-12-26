@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style-business.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    
+</head>
+<body>
+    <aside>
+        <h2>VAR</h2>
+        <ul>
+            <li><a href="home-test.html"><i class="bi bi-house"></i> Início</a></li>
+            <li><a href="/team.html" class=""><i class="bi bi-people"></i> Equipes</a></li>
+            <li><a href="/business.html"><i class="bi bi-building"></i> Meu Negócio</a></li>
+            <li><a href="/manage-colab.html"><i class="bi bi-person-circle"></i> Gerenciar Colaboradores</a></li>
+            <li><a href="/conversationAI.html"><i class="bi bi-robot"></i> AIV </a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <header>
+            <div class="itm-1">
+                <form action="my-form">
+                    <input type="text" id="search" placeholder="Sobre o negocio...">
+                    <input type="submit" id="button" value="Perguntar">
+                </form>
+            </div>
+            <div class="itm-2">
+                <i class="bi bi-sun"></i>
+                <i class="bi bi-person-fill"></i>
+                <i class="bi bi-floppy2"></i>
+            </div>
+        </header>
+
+        <section id="meu-negocio" style="padding: 40px;">
+        <div style="background: white; border-radius: var(--radius); box-shadow: 0 2px 8px var(--shadow); padding: 30px;">
+            
+            <h2 style="color: var(--primary-color); margin-bottom: 25px; font-weight: 600;">
+                <i class="bi bi-building"></i> Meu Negócio
+            </h2>
+
+            <form id="formEmpresa" style="display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+
+                <input type="hidden" id="id_empresa">
+
+                <div>
+                    <label for="cnpj">CNPJ</label>
+                    <input type="text" id="cnpj" placeholder="00.000.000/0000-00" 
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div>
+                    <label for="nome">Nome da Empresa</label>
+                    <input type="text" id="nome" placeholder="Nome Fantasia" 
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div style="grid-column: 1 / -1;">
+                    <label for="contexto">Contexto</label>
+                    <textarea id="contexto" rows="3" placeholder="Descreva o propósito da empresa..."
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;"></textarea>
+                </div>
+
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="contato@empresa.com"
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div>
+                    <label for="telefone">Telefone</label>
+                    <input type="text" id="telefone" placeholder="(11) 99999-9999"
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div>
+                    <label for="login">Login</label>
+                    <input type="text" id="login" placeholder="Usuário de acesso"
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div>
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" placeholder="••••••••"
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                </div>
+
+                <div>
+                    <label for="id_setor">Setor</label>
+                    <select id="id_setor" 
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                        <option value="">Selecione um setor</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="id_cargo">Cargo</label>
+                    <select id="id_cargo"
+                        style="width:100%; padding:10px; border-radius:var(--radius); border:1px solid #ccc;">
+                        <option value="">Selecione um cargo</option>
+                    </select>
+                </div>
+            </form>
+
+            <div style="display:flex; gap:15px; justify-content:flex-end; margin-top:30px;">
+                <button id="btnSalvar" 
+                    style="background-color:var(--primary-color); color:white; border:none; border-radius:var(--radius); padding:10px 25px; cursor:pointer; transition:0.3s;">
+                    <i class="bi bi-check-circle"></i> Salvar Alterações
+                </button>
+
+                <button type="reset" 
+                    style="background-color:#6c757d; color:white; border:none; border-radius:var(--radius); padding:10px 25px; cursor:pointer; transition:0.3s;">
+                    <i class="bi bi-x-circle"></i> Limpar
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+        
+    </main>
+
+
+    <script src="/javascript/mybusiness-logic.js"></script>
+    <script src="/javascript/robot-AI.js"></script>
+
+
+
+        
+</body>
+</html>
